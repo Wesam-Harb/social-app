@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--main-bg);
+}
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+}
+
+:root {
+  /* Light Mode Colors */
+  --main-bg: #ffffff;
+  --secondary-text: #1a1a1a;
+  --main-text: #1976d2;
+  --post-bg: 255 255 255;
+  --border-color: "";
+  --menu-bg: white;
+}
+
+.dark {
+  /* Dark Mode Colors */
+  --main-bg: #0f1214;
+  --secondary-text: #f8fafc;
+  --main-text: #0073e6;
+  --post-bg: 15 22 29;
+  --border-color: #1d2126;
+  --menu-bg: #14181b;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+.perspective-\[1200px\] {
+  perspective: 1200px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
